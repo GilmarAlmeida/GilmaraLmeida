@@ -25,14 +25,8 @@ target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuld
 
 ---
 🧠 O que eu faço
-🏗️ SaaS e sistemas de alta escala
 ⚡ Otimização de performance
-🧩 Arquitetura limpa e design de sistemas
-🔐 APIs seguras e autenticação
-💳 Pagamentos, assinaturas e regras de negócio
 🤖 Automação e integrações
-📊 Dashboards e análises
-🎓 Ensino e mentoria para desenvolvedores
 ---
 🛠️ Tech Stack
 Frontend
