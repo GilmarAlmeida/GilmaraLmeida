@@ -62,4 +62,4 @@ DevOps & Tools
 > It's about building solutions that scale, last, and generate real value."_
 ---
 ⭐ If you like my work, consider starring a repository  
-🤝 Always open to collaborations, partnerships, an
+🤝 Always open to collaborations.
